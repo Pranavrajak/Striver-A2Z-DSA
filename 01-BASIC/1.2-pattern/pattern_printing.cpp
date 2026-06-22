@@ -83,9 +83,19 @@ void pattern08(int n){
         std::cout <<"\n";
     }
 }
+void pattern09(int n){
+    for(int i = 1 ; i <= n ; i++){
+        char ch = 'A';
+        for (char j = 1 ; j < i ;j++){
+            std::cout << ch <<" ";
+            ch++;
+        }
+        std::cout <<"\n";
+    }
+}
 int main(){
     
-    pattern08(5);
+    pattern09(5);
     
     
     return 0;
